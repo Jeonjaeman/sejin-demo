@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>세진에스앤피 | 제품 상세</title>
+<meta name="description" content="세진에스앤피 제품 상세. 제품 개요와 주요 정보, 적용 설비를 확인하고 카탈로그 자료를 요청하실 수 있습니다.">
+<script>(function(){var d=document.documentElement;d.classList.add('js');if(/[?&]motion=1/.test(location.search)||!matchMedia('(prefers-reduced-motion: reduce)').matches)d.classList.add('motion');})();</script>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;800&display=swap">
+<link rel="stylesheet" href="../vendor/lenis.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="is-light sub">
+<header class="hd" id="hd"></header>
+
+<main id="dt">
+  <section class="dt" aria-labelledby="dtH">
+    <p class="ph__crumb" id="dtCrumb"></p>
+    <div class="dt__top">
+      <figure class="dt__vis" id="dtVis">
+        <span class="tag tag--red" id="dtTag"></span>
+        <div class="dt__floor"></div>
+        <div class="dt__obj" id="dtObj"><img src="../assets/gen/p_isovalve.webp" alt="" width="1200" height="1200" id="dtImg"></div>
+        <figcaption><span id="dtCapL"></span><span id="dtCapR"></span></figcaption>
+      </figure>
+      <div class="dt__inf">
+        <div>
+          <p class="eyebrow" id="dtGrp"></p>
+          <h1 id="dtH"></h1>
+          <p class="en" id="dtEn"></p>
+          <p class="dt__lead" id="dtLead"></p>
+        </div>
+        <div class="dt__cert">
+          <div id="dtCerts"></div>
+          <div id="reqBtn"></div>
+          <p class="dt__note" id="dtNote"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5"/><path d="M8 7.2v4M8 4.6v.6"/></svg><span id="dtNoteT"></span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="ov" aria-labelledby="ovT">
+    <div class="sec__h"><p class="eyebrow eyebrow--red">01</p><h2 id="ovT">제품 소개</h2><p>PRODUCT OVERVIEW</p></div>
+    <div class="ov">
+      <figure class="ov__pic"><img src="../assets/gen/s_valve.webp" alt="" width="2000" height="1125" loading="lazy" decoding="async" id="ovImg"></figure>
+      <div><h3 id="ovH"></h3><ol id="ovL"></ol></div>
+    </div>
+  </section>
+
+  <section class="sec" id="spec" aria-labelledby="specT">
+    <div class="sec__h"><p class="eyebrow eyebrow--red">02</p><h2 id="specT">제품 주요 정보</h2><p>PRODUCT INFORMATION</p></div>
+    <table class="spec">
+      <caption id="specN"></caption>
+      <thead><tr><th scope="col">구분</th><th scope="col">세부 내용</th></tr></thead>
+      <tbody id="specB"></tbody>
+    </table>
+  </section>
+
+  <section class="sec" id="app" aria-labelledby="appT">
+    <div class="sec__h"><p class="eyebrow eyebrow--red">03</p><h2 id="appT">적용 설비</h2><p>APPLICATIONS</p></div>
+    <div class="app" id="appL"></div>
+  </section>
+
+  <section class="rel" id="rel" aria-labelledby="relH">
+    <div class="rel__h"><h2 id="relH"></h2><span id="relAll"></span></div>
+    <div class="pl" id="relL"></div>
+  </section>
+
+  <section class="cb" id="cb" aria-labelledby="cbH">
+    <div class="cb__bg" aria-hidden="true"><img src="../assets/gen/s_consult.webp" alt="" width="2000" height="1125" loading="lazy" decoding="async" id="cbBg"></div>
+    <div>
+      <p class="eyebrow">기술 상담</p>
+      <h2 id="cbH"></h2>
+      <p id="cbP"></p>
+      <ul class="cb__pts" id="cbPts"></ul>
+    </div>
+    <div id="cbBtn"></div>
+  </section>
+</main>
+
+<dialog class="dlg" id="dlg" aria-labelledby="dlgH">
+  <button class="dlg__x" type="button" data-close aria-label="팝업 닫기"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19"/></svg></button>
+  <div class="dlg__in" id="dlgBody"></div>
+</dialog>
+
+<footer class="ftr" id="ftr"></footer>
+
+<script src="../assets/data/products.js"></script>
+<script src="../vendor/gsap.min.js"></script>
+<script src="../vendor/ScrollTrigger.min.js"></script>
+<script src="../vendor/lenis.min.js"></script>
+<script src="js/layout.js"></script>
+<script src="js/catalog.js"></script>
+</body>
+</html>

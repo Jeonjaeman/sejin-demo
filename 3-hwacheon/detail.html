@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>세진에스앤피 | 제품 상세</title>
+<meta name="description" content="세진에스앤피(주) 제품 상세 정보와 카탈로그 자료 요청 안내입니다.">
+<script>(function(){var h=document.documentElement;h.classList.add('js');var q=/[?&]motion=1(&|$)/.test(location.search);var r=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;if(q||!r)h.classList.add('motion');document.addEventListener('error',function(e){var t=e.target;if(t&&t.tagName==='IMG')t.classList.add('is-missing');},true);})();</script>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<link rel="stylesheet" href="../vendor/lenis.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="detail">
+<a class="skip" href="#main">본문 바로가기</a>
+<header id="site-header" class="header"></header>
+<script src="../assets/data/products.js"></script>
+<script src="js/layout.js"></script>
+
+<main id="main">
+  <section class="dt-hero">
+    <div class="inner">
+      <ol class="breadcrumb" id="dtCrumb" aria-label="현재 위치"></ol>
+      <div class="dt-grid">
+        <div class="dt-stage" id="dtStage">
+          <div class="dt-tag" id="dtTag"></div>
+          <div class="dt-shadow"></div>
+          <div class="dt-obj"><img id="dtImg" src="../assets/gen/p_isovalve.webp" alt="" width="1200" height="1200"></div>
+        </div>
+        <div class="dt-info">
+          <p class="dt-en" id="dtEn"></p>
+          <h1 id="dtName"></h1>
+          <p class="dt-lead" id="dtLead"></p>
+          <div class="dt-cert" id="dtCert" hidden>
+            <p class="dt-cert-title">Certifications<br>&amp; Standards</p>
+            <ul class="dt-badges" id="dtBadges"></ul>
+          </div>
+          <div class="dt-actions">
+            <button type="button" class="btn btn-primary" id="dtCatalog"><span>자료 요청</span><svg class="ico-arrow" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+            <a class="btn btn-line" href="index.html#contact"><span>견적문의</span><svg class="ico-arrow" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </div>
+          <p class="dt-note" id="dtNote">상세 기술자료 및 카탈로그는 자료 요청을 통해 제공됩니다.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="dt-body">
+    <nav class="page-tab" id="dtTabs" aria-label="상세 구역" hidden>
+      <a class="tab-item is-active" href="#overview">제품 소개</a>
+      <a class="tab-item" href="#spec">제품 주요 정보</a>
+      <a class="tab-item" href="#apps">적용 설비</a>
+    </nav>
+
+    <section class="dt-sec" id="secOverview" hidden>
+      <div class="inner">
+        <div class="dt-sec-head" id="overview"><h2>제품 소개</h2><span>PRODUCT OVERVIEW</span></div>
+        <div class="ov-grid">
+          <figure class="ov-photo"><img id="ovImg" src="../assets/gen/s_valve.webp" alt="" width="2000" height="1125" loading="lazy" decoding="async"></figure>
+          <div class="ov-text">
+            <h3 id="ovTitle"></h3>
+            <ul class="ov-list" id="ovList"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="dt-sec" id="secSpec" hidden>
+      <div class="inner">
+        <div class="dt-sec-head" id="spec"><h2>제품 주요 정보</h2><span>PRODUCT INFORMATION</span></div>
+        <table class="spec">
+          <caption>제품 주요 정보</caption>
+          <thead><tr><th scope="col">구분</th><th scope="col">세부 내용</th></tr></thead>
+          <tbody id="specBody"></tbody>
+        </table>
+        <p class="spec-note" id="specNote"></p>
+      </div>
+    </section>
+
+    <section class="dt-sec" id="secApps" hidden>
+      <div class="inner">
+        <div class="dt-sec-head" id="apps"><h2>적용 설비</h2><span>APPLICATIONS</span></div>
+        <div class="app-grid" id="appGrid"></div>
+      </div>
+    </section>
+
+    <section class="rel" id="secRel">
+      <div class="inner">
+        <div class="dt-sec-head"><h2 id="relTitle">같은 분야 제품</h2><span>RELATED PRODUCTS</span></div>
+        <div class="prd-grid prd-grid-4" id="relGrid"></div>
+      </div>
+    </section>
+
+    <div class="inner cta-wrap">
+      <section class="cta-banner" id="ctaBanner" aria-label="기술 상담 안내"></section>
+    </div>
+  </div>
+</main>
+
+<footer id="site-footer" class="footer"></footer>
+
+<script src="../vendor/gsap.min.js"></script>
+<script src="../vendor/ScrollTrigger.min.js"></script>
+<script src="../vendor/lenis.min.js"></script>
+<script src="js/sub.js"></script>
+</body>
+</html>

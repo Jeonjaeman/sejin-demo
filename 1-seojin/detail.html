@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>세진에스앤피 | 제품 상세</title>
+<meta name="description" content="세진에스앤피(주) 제품 상세 정보와 카탈로그 자료 요청.">
+<script>(function(){var d=document.documentElement;d.classList.add('js');var r=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;if(!r||/[?&]motion=1(&|$)/.test(location.search))d.classList.add('motion');})();</script>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<link rel="stylesheet" href="../vendor/lenis.css">
+<link rel="stylesheet" href="../vendor/swiper-bundle.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="detail" id="top">
+<a class="skip" href="#main">본문 바로가기</a>
+<header id="hd" data-start="light"></header>
+
+<main id="main">
+  <section class="pd-top" aria-labelledby="pdName">
+    <div class="inner">
+      <nav aria-label="현재 위치"><ol class="crumb" id="crumb"></ol></nav>
+      <div class="pd-grid">
+        <div class="pd-stage" id="pdStage">
+          <p class="ghost" id="pdGhost" aria-hidden="true"></p>
+          <span class="floor" aria-hidden="true"></span>
+          <div class="obj" id="pdObj"></div>
+          <span class="tick" id="pdTick" aria-hidden="true"></span>
+          <span class="tick tick2" aria-hidden="true">SEJIN S&amp;P</span>
+        </div>
+        <div class="pd-info">
+          <p class="dot cat-l" id="pdCat"></p>
+          <h1 id="pdName" data-lines></h1>
+          <p class="en" id="pdEn"></p>
+          <p class="ld" id="pdLead"></p>
+          <div class="certs" id="pdCerts" hidden></div>
+          <div class="pd-act">
+            <button class="btn btn--navy btn--lg" type="button" id="reqOpen" aria-haspopup="dialog">자료 요청</button>
+            <a class="btn btn--lg" href="index.html#contact">견적문의</a>
+          </div>
+          <p class="pd-note" id="pdNote"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pd-sec" id="pdOver" hidden aria-labelledby="ovH">
+    <div class="inner">
+      <div class="pd-sec-hd"><h2 id="ovH" data-split>제품 소개</h2><span>PRODUCT OVERVIEW</span></div>
+      <div class="over">
+        <figure class="over-pic rv-clip" id="ovPic"></figure>
+        <div>
+          <h3 id="ovTitle" data-split></h3>
+          <ol id="ovList"></ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pd-sec" id="pdSpec" hidden aria-labelledby="spH">
+    <div class="inner">
+      <div class="pd-sec-hd"><h2 id="spH" data-split>제품 주요 정보</h2><span>PRODUCT INFORMATION</span></div>
+      <table class="spec">
+        <caption>제품 주요 정보</caption>
+        <thead><tr><th scope="col">구분</th><th scope="col">세부 내용</th></tr></thead>
+        <tbody id="spBody"></tbody>
+      </table>
+      <p class="spec-note" id="spNote"></p>
+    </div>
+  </section>
+
+  <section class="pd-sec" id="pdApp" hidden aria-labelledby="apH">
+    <div class="inner">
+      <div class="pd-sec-hd"><h2 id="apH" data-split>적용 설비</h2><span>APPLICATIONS</span></div>
+      <div class="apps" id="apps"></div>
+    </div>
+  </section>
+
+  <section class="rel" aria-labelledby="relH">
+    <div class="inner">
+      <div class="rel-hd">
+        <div><p class="dot" id="relCat"></p><h2 id="relH">같은 분야의 다른 제품</h2></div>
+        <div class="lineup-nav">
+          <button class="arrow-btn" type="button" id="relPrev" aria-label="이전 제품"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 5l-7 7 7 7M22 12H2" stroke="currentColor" stroke-width="2"/></svg></button>
+          <button class="arrow-btn" type="button" id="relNext" aria-label="다음 제품"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M15 19l7-7-7-7M2 12h20" stroke="currentColor" stroke-width="2"/></svg></button>
+        </div>
+      </div>
+      <div class="swiper" id="relSwiper"><div class="swiper-wrapper" id="relWrap"></div></div>
+    </div>
+  </section>
+
+  <section class="ask" id="ask" data-hd="dark" aria-label="기술 상담 안내"></section>
+</main>
+
+<footer id="ft"></footer>
+
+<!-- 자료 요청 팝업 -->
+<dialog class="dlg" id="reqDlg" aria-labelledby="reqTitle" data-lenis-prevent>
+  <div class="dlg-hd">
+    <h2 id="reqTitle">카탈로그 자료 요청</h2>
+    <p>아래 정보를 입력해 주시면 요청하신 카탈로그를 이메일로 보내드립니다.</p>
+    <span class="for" id="reqFor"></span>
+    <button class="dlg-x" type="button" aria-label="닫기" data-dlg-close></button>
+  </div>
+  <div class="dlg-bd">
+    <div>
+      <form class="form" data-form novalidate aria-label="카탈로그 자료 요청">
+        <div class="fld fld--full" data-req><label for="r-company">회사명<span class="req">*</span></label><input id="r-company" name="company" type="text" autocomplete="organization" placeholder="회사명을 입력해 주세요." required><p class="err" role="alert"></p></div>
+        <div class="fld" data-req><label for="r-name">성함<span class="req">*</span></label><input id="r-name" name="name" type="text" autocomplete="name" placeholder="성함을 입력해 주세요." required><p class="err" role="alert"></p></div>
+        <div class="fld"><label for="r-dept">부서 / 직책</label><input id="r-dept" name="dept" type="text" autocomplete="organization-title" placeholder="예) 생산기술팀 / 과장"><p class="err" role="alert"></p></div>
+        <div class="fld" data-req><label for="r-email">이메일<span class="req">*</span></label><input id="r-email" name="email" type="email" autocomplete="email" placeholder="example@company.co.kr" required><p class="err" role="alert"></p></div>
+        <div class="fld"><label for="r-tel">연락처</label><input id="r-tel" name="tel" type="tel" autocomplete="tel" placeholder="예) 010-1234-5678"><p class="err" role="alert"></p></div>
+        <div class="fld fld--full" data-req role="radiogroup" aria-labelledby="r-purpose">
+          <span class="lb" id="r-purpose">자료 요청 목적<span class="req">*</span></span>
+          <div class="radios">
+            <label class="radio"><input type="radio" name="purpose" value="new"><span>신규 설비 도입 검토</span></label>
+            <label class="radio"><input type="radio" name="purpose" value="improve"><span>기존 설비 안전성 개선</span></label>
+            <label class="radio"><input type="radio" name="purpose" value="info"><span>제품 및 기술 정보 확인</span></label>
+            <label class="radio"><input type="radio" name="purpose" value="project"><span>설계 및 프로젝트 검토</span></label>
+            <label class="radio"><input type="radio" name="purpose" value="etc"><span>기타 (직접 입력)</span></label>
+          </div>
+          <div class="radio-etc" hidden><label class="blind" for="r-etc">기타 목적</label><input id="r-etc" name="purposeEtc" type="text" placeholder="내용을 입력해 주세요."></div>
+          <p class="err" role="alert"></p>
+        </div>
+        <div class="fld fld--full"><label for="r-msg">추가 문의사항<span class="opt">(선택)</span></label><textarea id="r-msg" name="message" placeholder="적용 설비, 취급 분진, 요청 사항 등을 자유롭게 입력해 주세요."></textarea><p class="err" role="alert"></p></div>
+        <div class="fld fld--full" data-req>
+          <label class="chk"><input type="checkbox" name="agree" required><i aria-hidden="true"></i><span>개인정보 수집 및 이용에 동의합니다. (필수)</span></label>
+          <p class="err" role="alert"></p>
+        </div>
+        <div class="fld fld--full">
+          <label class="chk"><input type="checkbox" name="news"><i aria-hidden="true"></i><span>제품 및 기술 관련 정보 수신에 동의합니다. (선택)</span></label>
+        </div>
+        <div class="fld--full"><button class="btn btn--navy btn--lg btn--block" type="submit">카탈로그 이메일로 받기</button></div>
+      </form>
+      <div class="form-done" role="status">
+        <svg viewBox="0 0 56 56" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="28" cy="28" r="26"/><path d="M17 29l8 8 15-17"/></svg>
+        <h3>자료 요청이 접수되었습니다.</h3>
+        <p>입력하신 이메일로 카탈로그를 보내드리겠습니다.</p>
+        <button class="btn" type="button" data-dlg-close>닫기</button>
+      </div>
+    </div>
+  </div>
+</dialog>
+
+<script src="../assets/data/products.js"></script>
+<script src="../vendor/gsap.min.js"></script>
+<script src="../vendor/ScrollTrigger.min.js"></script>
+<script src="../vendor/lenis.min.js"></script>
+<script src="../vendor/swiper-bundle.min.js"></script>
+<script src="js/main.js"></script>
+<script src="js/catalog.js"></script>
+</body>
+</html>

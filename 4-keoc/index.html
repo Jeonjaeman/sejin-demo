@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>세진에스앤피 | 산업 현장의 안전을 위한 전문 폭발방지 솔루션</title>
+<meta name="description" content="화염 감지, 폭발 예방·방지 장비, 풍량 계측, 안전 컨설팅까지. 세진에스앤피(주)의 산업 안전 통합 솔루션.">
+<script>(function(){var d=document.documentElement;d.classList.add('js');if(/[?&]motion=1/.test(location.search)||!matchMedia('(prefers-reduced-motion: reduce)').matches)d.classList.add('motion');})();</script>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../vendor/swiper-bundle.min.css">
+<link rel="stylesheet" href="../vendor/lenis.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="home">
+<a class="skip" href="#main">본문 바로가기</a>
+<header id="header"></header>
+
+<main id="main">
+  <!-- 히어로: 영상 3편 -->
+  <section class="hero" aria-label="주요 소개" aria-roledescription="carousel">
+    <div class="swiper" id="heroSwiper">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide" data-name="폭발방지">
+          <div class="bg" style="background-image:url(../assets/gen/v_plant.webp)"><video muted loop playsinline preload="metadata" poster="../assets/gen/v_plant.webp" src="../assets/gen/v_plant.mp4"></video></div>
+          <div class="txt">
+            <p class="kicker">Explosion Protection</p>
+            <h1 class="tit" data-words>산업 현장의 안전을 위한<br>전문 폭발방지 솔루션</h1>
+            <p class="desc">기술 전문성과 현장 경험을 바탕으로 사람과 설비, 산업의 안전을 지킵니다.</p>
+          </div>
+        </div>
+        <div class="swiper-slide" data-name="FIREYE">
+          <div class="bg" style="background-image:url(../assets/gen/v_flame.webp)"><video muted loop playsinline preload="none" poster="../assets/gen/v_flame.webp" data-src="../assets/gen/v_flame.mp4"></video></div>
+          <div class="txt">
+            <p class="kicker">Flame Scanner &amp; Burner Control</p>
+            <h2 class="tit" data-words>화염을 읽는 눈, FIREYE</h2>
+            <p class="desc">산업용 버너의 안전하고 효율적인 운전을 위한 글로벌 화염 제어 솔루션</p>
+          </div>
+        </div>
+        <div class="swiper-slide" data-name="AIR FLOW">
+          <div class="bg" style="background-image:url(../assets/gen/v_duct.webp)"><video muted loop playsinline preload="none" poster="../assets/gen/v_duct.webp" data-src="../assets/gen/v_duct.mp4"></video></div>
+          <div class="txt">
+            <p class="kicker">Airflow Measurement</p>
+            <h2 class="tit" data-words>보이지 않는 바람까지<br>정확하게</h2>
+            <p class="desc">공조 및 산업 설비의 풍량을 정확하게 측정하고 모니터링하는 계측 솔루션</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <p class="scrollcue" aria-hidden="true">SCROLL</p>
+    <div class="ctrl">
+      <div class="steps" role="tablist" aria-label="슬라이드 선택">
+        <button type="button" role="tab" aria-label="1번 슬라이드 폭발방지 솔루션"><b>01</b><span>폭발방지 솔루션</span></button>
+        <button type="button" role="tab" aria-label="2번 슬라이드 FIREYE"><b>02</b><span>FIREYE 화염 제어</span></button>
+        <button type="button" role="tab" aria-label="3번 슬라이드 AIR FLOW"><b>03</b><span>AIR FLOW 풍량 계측</span></button>
+      </div>
+      <div class="arrows">
+        <button type="button" class="prev" aria-label="이전 슬라이드"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12H4M10 6l-6 6 6 6"/></svg></button>
+        <button type="button" class="toggle" aria-label="자동 전환 멈춤" aria-pressed="false"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path class="i-pause" d="M8 6h3v12H8zM13 6h3v12h-3z"/><path class="i-play" d="M9 6l9 6-9 6z" style="display:none"/></svg></button>
+        <button type="button" class="next" aria-label="다음 슬라이드"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Overview -->
+  <section class="overview" id="overview" aria-labelledby="ov-t">
+    <canvas id="waveCanvas" aria-hidden="true"></canvas>
+    <div class="split ani">
+      <div class="title"><p class="label">Overview<i></i></p></div>
+      <div class="con">
+        <h2 class="big" id="ov-t">
+          <div><span class="l1a">화재·폭발 위험을</span><span class="capsule" aria-hidden="true"><img src="../assets/gen/s_burner.webp" alt="" width="2000" height="1125" loading="lazy" decoding="async"></span><span class="l1b">먼저 읽고</span></div>
+          <div><span class="l2">확산을 차단하는</span></div>
+          <div><span class="l3">산업 안전 통합 솔루션</span></div>
+        </h2>
+        <p class="lead" data-fade>화염 감지부터 폭발 예방과 방지, 풍량 계측, 안전 컨설팅까지. 기술 전문성과 현장 경험을 바탕으로 사람과 설비, 산업의 안전을 지킵니다.</p>
+        <a class="more" href="#about" data-fade>회사소개 <i></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 폭발방지 솔루션 계통도 -->
+  <section class="sys" id="system" aria-labelledby="sys-t">
+    <div class="pinbox">
+      <div class="split ani">
+        <div class="title">
+          <p class="label">Explosion Protection<i></i></p>
+          <h2 class="hl" id="sys-t">산업 현장의<br>화재·폭발 위험을<br>차단하는 <em>폭발방지 솔루션</em></h2>
+          <p class="lead" data-fade>설계·엔지니어링부터 검증된 장비 적용까지, 산업 현장에 최적화된 폭발방지 솔루션을 제공합니다.</p>
+          <ul class="strength" id="strength"></ul>
+        </div>
+        <div class="con">
+          <div class="stage ani" id="stage">
+            <img class="base" src="../assets/gen/s_system.webp" alt="사일로, 버켓 엘리베이터, 집진기로 이어지는 분체 설비와 폭발방지 장비 설치 위치" width="2000" height="1125" loading="lazy" decoding="async">
+            <canvas aria-hidden="true"></canvas>
+            <div class="veil" aria-hidden="true"></div>
+            <div class="tip" id="sysTip" aria-live="polite"></div>
+          </div>
+          <div class="tabs5" id="sysTabs" role="tablist" aria-label="폭발방지 장비"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BUSINESS AREA -->
+  <section class="section biz" id="business" aria-labelledby="biz-t">
+    <div class="split">
+      <div class="title ani">
+        <p class="label">Business Area<i></i></p>
+        <h2 class="hl" id="biz-t">산업 현장의<br>화재·폭발 위험을<br>차단하는<br>통합 솔루션</h2>
+        <p class="lead" data-fade>설계부터 장비 공급, 검증, 컨설팅까지 산업 현장에 최적화된 화재·폭발 안전 솔루션을 제공합니다.</p>
+        <a class="more" href="products.html" data-link data-fade>제품 전체 보기 <i></i></a>
+      </div>
+      <div class="con"><ul id="bizList"></ul></div>
+    </div>
+  </section>
+
+  <!-- 대표 제품 -->
+  <section class="section feat" id="products" aria-labelledby="feat-t">
+    <ul id="featList">
+      <li class="head ani">
+        <p class="label">Product<i></i></p>
+        <h2 class="hl" id="feat-t">감지하고,<br>차단하고,<br>계측합니다</h2>
+        <p class="lead" data-fade>폭발 방산·차단 장비부터 화염 감지와 풍량 계측까지, 분야별 대표 장비를 소개합니다.</p>
+        <a class="more" href="products.html" data-link data-fade><span>제품 <span id="pTotal"></span>종 모두 보기</span> <i></i></a>
+      </li>
+    </ul>
+  </section>
+
+  <!-- 안전컨설팅 -->
+  <section class="section" id="consulting" aria-labelledby="con-t">
+    <div class="split">
+      <div class="title ani">
+        <p class="label">Safety Consulting<i></i></p>
+        <h2 class="hl" id="con-t">시험으로<br>확인하고<br>진단으로<br>대비합니다</h2>
+        <p class="lead" data-fade>분체 시료 테스트를 통한 폭발 특성 분석과 화재·폭발 전문가의 안전진단 및 위험성평가 컨설팅을 제공합니다.</p>
+        <a class="more" href="#contact" data-fade>컨설팅 문의 <i></i></a>
+      </div>
+      <div class="con"><ol class="tests" id="testList" aria-label="시료테스트"></ol></div>
+    </div>
+    <div class="svc" id="service">
+      <div class="head ani">
+        <div>
+          <p class="label">Consulting Service<i></i></p>
+          <h3 class="hl">위험을 찾아내고 대책을 설계하는<br>안전컨설팅 <span id="svcCount"></span>종</h3>
+        </div>
+        <a class="more" href="#contact" data-fade>상담 요청 <i></i></a>
+      </div>
+      <div class="panel ani" id="svcPanel" data-stagger>
+        <img src="../assets/gen/s_consult.webp" alt="" width="2000" height="1125" loading="lazy" decoding="async">
+      </div>
+    </div>
+  </section>
+
+  <!-- 회사소개 -->
+  <section class="section about" id="about" aria-labelledby="ab-t">
+    <div class="wrap">
+      <div class="img ani"><div class="clip"><img src="../assets/gen/s_building.webp" alt="세진에스앤피 사옥 전경" width="2000" height="1125" loading="lazy" decoding="async"></div></div>
+      <div class="body">
+        <div class="ani">
+          <p class="label">About<i></i></p>
+          <h2 class="hl" id="ab-t">30년 이상의 경험과 전문성으로<br>산업 현장의 안전을 지켜온<br>세진에스앤피(주)</h2>
+        </div>
+        <div class="greet ani">
+          <p>안녕하십니까. 세진에스앤피(주)입니다.</p>
+          <p>저희 세진에스앤피(주)는 30년 이상 축적해 온 기술력과 현장 경험을 바탕으로 산업 현장의 화재·폭발 위험을 사전에 예방하고, 보다 안전한 작업 환경을 구현하는 전문 솔루션을 제공하고 있습니다.</p>
+          <p>앞으로도 고객의 안전과 설비의 안정적인 운영을 최우선으로, 신뢰할 수 있는 기술과 지속적인 혁신을 통해 산업 안전 분야의 든든한 파트너가 되겠습니다.</p>
+        </div>
+        <ul class="stats ani" id="stats" data-stagger></ul>
+      </div>
+    </div>
+    <div class="loc" id="location">
+      <div class="info">
+        <div class="ani"><p class="label">Location<i></i></p><h3>오시는 길</h3></div>
+        <dl class="ani" id="locInfo" data-stagger></dl>
+      </div>
+      <div class="map ani"><iframe title="세진에스앤피 위치 지도" src="https://maps.google.com/maps?q=서울시 금천구 가산디지털2로 143&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+    </div>
+  </section>
+
+  <!-- BUSINESS PARTNER -->
+  <section class="section partner" id="partner" aria-labelledby="pt-t">
+    <div class="head ani">
+      <p class="label">Business Partner<i></i></p>
+      <h2 class="hl" id="pt-t">세진에스앤피와 함께하는 파트너</h2>
+      <p class="lead" data-fade>세진에스앤피의 안전 솔루션과 함께하는 주요 거래처입니다.</p>
+    </div>
+    <div class="swiper ani" id="partnerSwiper">
+      <ul class="swiper-wrapper" id="partnerList"></ul>
+      <div class="swiper-scrollbar"></div>
+    </div>
+  </section>
+
+  <!-- 견적문의 유도 -->
+  <section class="cta" aria-labelledby="cta-t">
+    <div class="box ani">
+      <div class="bg"><img src="../assets/gen/s_plant.webp" alt="" width="2000" height="1125" loading="lazy" decoding="async"></div>
+      <div class="in">
+        <p class="label">Estimate<i></i></p>
+        <h2 class="hl" id="cta-t">폭발 위험 지역에 필요한<br>방폭 컨설팅을 제안해 드립니다</h2>
+        <p class="lead">고객의 안전을 최우선으로 생각하는 세진에스앤피의 방식으로 폭발 위험 지역에 필요한 방폭 컨설팅 문의를 주시면 제안하여 드립니다.</p>
+        <a class="pill white" href="#contact">견적문의 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 문의 폼 -->
+  <section class="section contact" id="contact" aria-labelledby="ct-t">
+    <div class="split">
+      <div class="title ani">
+        <p class="label">Contact<i></i></p>
+        <h2 class="hl" id="ct-t">견적문의</h2>
+        <p class="lead" data-fade>현장 조건과 필요한 장비를 알려 주시면 담당자가 검토 후 회신드립니다.</p>
+        <dl class="aside" id="ctInfo" data-fade></dl>
+      </div>
+      <div class="con">
+        <div class="formbox ani" data-formbox>
+          <form data-validate novalidate aria-label="견적문의">
+            <div class="fgrid" data-stagger>
+              <div class="fld" data-rule="text"><label for="c-company">회사명<span class="req" aria-hidden="true">*</span></label><input id="c-company" name="company" type="text" autocomplete="organization" required><p class="msg" role="alert"></p></div>
+              <div class="fld" data-rule="text"><label for="c-name">담당자명<span class="req" aria-hidden="true">*</span></label><input id="c-name" name="name" type="text" autocomplete="name" required><p class="msg" role="alert"></p></div>
+              <div class="fld"><label for="c-dept">부서/직책</label><input id="c-dept" name="dept" type="text" autocomplete="organization-title"></div>
+              <div class="fld" data-rule="email"><label for="c-email">이메일<span class="req" aria-hidden="true">*</span></label><input id="c-email" name="email" type="email" autocomplete="email" inputmode="email" required><p class="msg" role="alert"></p></div>
+              <div class="fld" data-rule="tel"><label for="c-tel">연락처<span class="req" aria-hidden="true">*</span></label><input id="c-tel" name="tel" type="tel" autocomplete="tel" inputmode="tel" placeholder="02-000-0000" required><p class="msg" role="alert"></p></div>
+              <div class="fld" data-rule="tel-opt"><label for="c-fax">팩스<span class="opt">선택</span></label><input id="c-fax" name="fax" type="tel" inputmode="tel"><p class="msg" role="alert"></p></div>
+              <div class="fld full" data-rule="text"><label for="c-body">요청 내용<span class="req" aria-hidden="true">*</span></label><textarea id="c-body" name="body" required placeholder="적용 설비, 취급 물질, 필요한 장비나 컨설팅 범위를 적어 주세요."></textarea><p class="msg" role="alert"></p></div>
+              <div class="fld full"><span class="lab">첨부파일<span class="opt">선택</span></span><div class="file"><input id="c-file" name="file" type="file"><label for="c-file">파일 선택</label><span>선택된 파일 없음</span></div></div>
+              <div class="fld full" data-rule="check"><label class="chk"><input type="checkbox" name="agree" required><span>개인정보 수집 및 이용에 동의합니다.<span class="req" aria-hidden="true">*</span><small>수집 항목: 회사명, 담당자명, 이메일, 연락처 · 이용 목적: 견적 및 상담 회신</small></span></label><p class="msg" role="alert"></p></div>
+            </div>
+            <div class="factions">
+              <p class="note"><span class="req" style="color:#DA201C">*</span> 표시는 필수 입력 항목입니다.</p>
+              <button class="pill solid" type="submit">견적문의 보내기 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></button>
+            </div>
+          </form>
+          <div class="done" role="status">
+            <div class="ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.500l5.500 5.500L20 7"/></svg></div>
+            <h3>견적문의가 접수되었습니다</h3>
+            <p><b data-who></b> 담당자님, 보내 주신 내용을 확인한 뒤 입력하신 연락처로 회신드리겠습니다.</p>
+            <button class="pill line" type="button" data-again>새 문의 작성</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer id="footer"></footer>
+
+<script src="../assets/data/products.js"></script>
+<script src="../vendor/gsap.min.js"></script>
+<script src="../vendor/ScrollTrigger.min.js"></script>
+<script src="../vendor/lenis.min.js"></script>
+<script src="../vendor/swiper-bundle.min.js"></script>
+<script src="js/main.js"></script>
+<script src="js/home.js"></script>
+</body>
+</html>

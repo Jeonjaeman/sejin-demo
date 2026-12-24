@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>세진에스앤피 | 제품</title>
+<meta name="description" content="FIREYE 화염 제어, 폭발예방솔루션, 폭발방지솔루션, AIR FLOW 풍량 계측 제품을 분야와 제품군별로 확인하실 수 있습니다.">
+<script>(function(){var d=document.documentElement;d.classList.add('js');if(/[?&]motion=1/.test(location.search)||!matchMedia('(prefers-reduced-motion: reduce)').matches)d.classList.add('motion');})();</script>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;800&display=swap">
+<link rel="stylesheet" href="../vendor/lenis.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="is-light sub">
+<header class="hd" id="hd"></header>
+
+<main>
+  <section class="ph" aria-labelledby="phH">
+    <p class="ph__crumb"><a href="index.html" id="phHome">Home</a><span>/</span><span>제품</span><span>/</span><span id="phCrumb"></span></p>
+    <div class="ph__row">
+      <div>
+        <h1 id="phH"><span>폭발방지솔루션</span></h1>
+        <p class="ph__en" id="phEn"></p>
+      </div>
+      <p class="ph__desc" id="phDesc"></p>
+    </div>
+    <div class="ph__ban">
+      <img src="../assets/gen/s_collector.webp" alt="" width="2000" height="1125" id="phBan">
+      <div id="phCnt"></div>
+    </div>
+  </section>
+
+  <div class="tabs">
+    <nav class="tabs__l" id="tabs" role="tablist" aria-label="제품 분야"></nav>
+    <div class="view" role="group" aria-label="보기 방식">
+      <button type="button" data-v="list" aria-pressed="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg>List View</button>
+      <button type="button" data-v="grid" aria-pressed="false"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 3h8v8H3zm10 0h8v8h-8zM3 13h8v8H3zm10 0h8v8h-8z"/></svg>Grid View</button>
+    </div>
+  </div>
+
+  <div class="cat" id="cat">
+    <aside class="flt" aria-label="제품군 필터">
+      <div class="flt__h"><span>Filters</span><button type="button" id="fltReset">Reset All</button></div>
+      <p class="flt__t">제품군</p>
+      <div class="flt__g" id="fltG"></div>
+      <p class="flt__n" id="fltN" aria-live="polite"></p>
+      <div class="flt__help" id="fltHelp"></div>
+    </aside>
+    <div id="list" aria-live="polite"></div>
+  </div>
+</main>
+
+<footer class="ftr" id="ftr"></footer>
+
+<script src="../assets/data/products.js"></script>
+<script src="../vendor/gsap.min.js"></script>
+<script src="../vendor/ScrollTrigger.min.js"></script>
+<script src="../vendor/lenis.min.js"></script>
+<script src="js/layout.js"></script>
+<script src="js/catalog.js"></script>
+</body>
+</html>

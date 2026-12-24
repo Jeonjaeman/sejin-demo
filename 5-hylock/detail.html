@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>세진에스앤피 | 제품 상세</title>
+<meta name="description" content="세진에스앤피(주) 제품 상세 정보와 카탈로그 자료 요청.">
+<meta name="robots" content="noindex,nofollow">
+<script>(function(){var d=document.documentElement;d.classList.add('js');if(/[?&]motion=1/.test(location.search)||!matchMedia('(prefers-reduced-motion: reduce)').matches)d.classList.add('motion');})();</script>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,700;125,800;125,900&display=swap">
+<link rel="stylesheet" href="../vendor/lenis.css">
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="../assets/brand/symbol.png">
+</head>
+<body data-page="detail">
+<a class="skip-link" href="#main" data-native>본문으로 건너뛰기</a>
+
+<main id="main">
+  <section class="dhero" aria-labelledby="pName">
+    <div class="wrap">
+      <nav class="crumb" aria-label="현재 위치"><a href="index.html">홈</a><i></i><a id="crumbCat" href="products.html"></a><i></i><span id="crumbGroup"></span></nav>
+      <div class="dhero-grid">
+        <div class="dvis" id="dvis">
+          <p class="dvis-en" aria-hidden="true" id="pGhost"></p>
+          <div class="dvis-floor" aria-hidden="true"></div>
+          <img id="pImg" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" width="1200" height="1200" alt="">
+          <canvas aria-label="제품 3D 형상, 좌우로 끌어 회전"></canvas>
+          <div class="dvis-tools" role="group" aria-label="보기 방식" hidden>
+            <button type="button" data-view="photo" aria-pressed="true">사진</button>
+            <button type="button" data-view="3d" aria-pressed="false">3D 형상</button>
+          </div>
+          <label class="dvis-ex">분해<input type="range" min="0" max="100" value="0" aria-label="3D 형상 분해 정도"></label>
+        </div>
+        <div class="dinfo">
+          <p class="cat" id="pCat"></p>
+          <h1 id="pName"></h1>
+          <p class="e" id="pEn"></p>
+          <p class="lead" id="pLead"></p>
+          <div class="certs" id="pCerts" hidden><p>Certifications<br>&amp; Standards</p><ul></ul></div>
+          <div class="dact">
+            <button class="btn btn-signal" type="button" id="reqBtn" data-open-catalog="">자료 요청<svg class="arr" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg></button>
+            <a class="btn btn-soft" href="index.html#contact">견적문의</a>
+          </div>
+          <p class="dnote"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5"/><path d="M8 7.2v4M8 4.8v.4"/></svg><span id="pNote"></span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="dsec" id="overview" aria-labelledby="ovH" hidden>
+    <div class="wrap">
+      <div class="dsec-head"><h2 id="ovH">제품 소개</h2><p>PRODUCT OVERVIEW</p></div>
+      <div class="dover">
+        <figure data-rv="clip"><img id="ovImg" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" width="2000" height="1125" alt="" loading="lazy" decoding="async" data-plx="12"></figure>
+        <div><h3 id="ovTitle" data-rv="words"></h3><ol id="ovList"></ol></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="dsec" id="info" aria-labelledby="inH" hidden>
+    <div class="wrap">
+      <div class="dsec-head"><h2 id="inH">제품 주요 정보</h2><p>PRODUCT INFORMATION</p></div>
+      <table class="spec"><caption>제품 주요 정보</caption><thead><tr><th scope="col">구분</th><th scope="col">세부 내용</th></tr></thead><tbody id="specBody"></tbody></table>
+      <p class="spec-note" id="specNote"></p>
+    </div>
+  </section>
+
+  <section class="dsec" id="apps" aria-labelledby="apH" hidden>
+    <div class="wrap">
+      <div class="dsec-head"><h2 id="apH">적용 설비</h2><p>APPLICATIONS</p></div>
+      <ul class="apps" id="appList" data-rv="scale" data-rv-group></ul>
+    </div>
+  </section>
+
+  <section class="rel" id="related" aria-labelledby="relH" hidden>
+    <div class="wrap">
+      <div class="dsec-head"><h2 id="relH">같은 분야 제품</h2><p>RELATED PRODUCTS</p></div>
+      <ul class="pcards" id="relList" data-rv="up" data-rv-group></ul>
+    </div>
+  </section>
+
+  <section class="ask" data-ask aria-label="기술 상담 안내"></section>
+</main>
+
+<script src="../assets/data/products.js"></script>
+<script src="../vendor/gsap.min.js"></script>
+<script src="../vendor/ScrollTrigger.min.js"></script>
+<script src="../vendor/lenis.min.js"></script>
+<script src="../vendor/three.min.js"></script>
+<script src="js/main.js"></script>
+<script src="js/models.js"></script>
+<script src="js/detail.js"></script>
+</body>
+</html>

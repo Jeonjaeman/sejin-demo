@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>세진에스앤피 | 홈페이지 리뉴얼 시안 6종</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--navy:#17418D;--red:#DA201C;--ink:#0B1220;--line:rgba(255,255,255,.12);--mute:#9AA7BD}
+html{overflow-x:clip}
+body{font-family:Pretendard,system-ui,sans-serif;background:var(--ink);color:#fff;line-height:1.6;word-break:keep-all;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1320px;margin:0 auto;padding:0 clamp(20px,4vw,48px)}
+header{padding:clamp(48px,8vw,104px) 0 clamp(32px,5vw,56px);background:radial-gradient(1200px 520px at 80% -10%,rgba(23,65,141,.55),transparent 70%)}
+.brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.02em;font-size:18px}
+.brand img{height:34px;width:auto}
+.eyebrow{margin-top:clamp(36px,6vw,72px);display:flex;align-items:center;gap:10px;font-size:13px;letter-spacing:.16em;color:var(--mute);text-transform:uppercase}
+.eyebrow::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--red)}
+h1{margin-top:16px;font-size:clamp(32px,5.4vw,68px);line-height:1.16;font-weight:800;letter-spacing:-.02em}
+h1 em{font-style:normal;color:#8FB2FF}
+.lead{margin-top:22px;max-width:760px;font-size:clamp(15px,1.4vw,18px);color:#C9D3E6}
+.facts{margin-top:clamp(28px,4vw,44px);display:flex;flex-wrap:wrap;gap:10px}
+.facts span{border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:14px;color:#DDE5F5}
+main{padding-bottom:clamp(64px,9vw,120px)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(18px,2.4vw,32px)}
+.card{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:22px;overflow:hidden;background:#101A2E;transition:transform .45s cubic-bezier(.2,.7,.2,1),border-color .3s,box-shadow .45s}
+.card:hover,.card:focus-visible{transform:translateY(-6px);border-color:rgba(143,178,255,.55);box-shadow:0 30px 60px -30px rgba(0,0,0,.8)}
+.card:focus-visible{outline:2px solid #8FB2FF;outline-offset:3px}
+.shot{position:relative;aspect-ratio:16/10;overflow:hidden;background:#0a1020}
+.shot img{width:100%;height:100%;object-fit:cover;object-position:top;display:block;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.card:hover .shot img{transform:scale(1.04)}
+.no{position:absolute;left:18px;top:16px;font-size:13px;font-weight:700;letter-spacing:.1em;background:rgba(11,18,32,.72);backdrop-filter:blur(8px);border:1px solid var(--line);border-radius:999px;padding:6px 14px}
+.body{padding:clamp(20px,2.4vw,30px);display:flex;flex-direction:column;gap:12px;flex:1}
+.body h2{font-size:clamp(20px,2vw,26px);font-weight:800;letter-spacing:-.01em}
+.ref{font-size:13px;color:var(--mute)}
+.body p{font-size:15px;color:#C9D3E6}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:2px}
+.tags span{font-size:12px;border-radius:6px;background:rgba(143,178,255,.12);color:#BBD0FF;padding:4px 9px}
+.go{margin-top:auto;padding-top:14px;display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);font-weight:700;font-size:15px}
+.go i{width:38px;height:38px;border-radius:50%;background:var(--red);display:grid;place-items:center;font-style:normal;transition:transform .3s}
+.card:hover .go i{transform:translateX(4px)}
+.common{margin-top:clamp(40px,6vw,72px);border:1px solid var(--line);border-radius:22px;padding:clamp(22px,3vw,40px);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.common h3{font-size:16px;margin-bottom:6px}
+.common p{font-size:14px;color:var(--mute)}
+footer{border-top:1px solid var(--line);padding:28px 0;font-size:13px;color:var(--mute)}
+@media (max-width:860px){.grid{grid-template-columns:1fr}.common{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:480px){.common{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="brand"><img src="assets/brand/symbol.png" alt="" width="352" height="424">SEJIN S&amp;P</div>
+    <p class="eyebrow">Website Renewal · Design Proposal</p>
+    <h1>세진에스앤피 홈페이지 리뉴얼<br><em>디자인 시안 6종</em></h1>
+    <p class="lead">보내 주신 기획안의 메뉴와 문구를 그대로 살려, 서로 다른 여섯 가지 분위기로 만들었습니다. 시안마다 메인, 제품 목록, 제품 상세, 카탈로그 자료 요청 창까지 이어서 보실 수 있습니다. PC에서 천천히 스크롤하며 보시면 차이가 잘 드러납니다.</p>
+    <div class="facts"><span>메인 첫 화면 영상 3편 전환</span><span>제품 31종 · 4개 분야</span><span>제품 상세 · 자료 요청 창</span><span>견적문의 폼</span><span>PC · 모바일 대응</span></div>
+  </div>
+</header>
+<main>
+  <div class="wrap">
+    <div class="grid">
+      <a class="card" href="1-seojin/index.html">
+        <div class="shot"><img src="thumbs/1.jpg" alt="시안 1 메인 화면" width="960" height="600"><span class="no">01</span></div>
+        <div class="body"><h2>시네마틱 기업형</h2><p class="ref">참고: 서진시스템</p>
+          <p>전면 영상과 큰 제목, 얇은 선 격자로 묵직한 제조 기업의 인상을 줍니다. 사업 분야가 스크롤에 맞춰 사진과 함께 넘어갑니다.</p>
+          <div class="tags"><span>전면 영상 히어로</span><span>고정 이미지 전환</span><span>설비 회전 스크롤</span></div>
+          <div class="go">시안 보기<i>→</i></div></div>
+      </a>
+      <a class="card" href="2-ipark/index.html">
+        <div class="shot"><img src="thumbs/2.jpg" alt="시안 2 메인 화면" width="960" height="600"><span class="no">02</span></div>
+        <div class="body"><h2>프리미엄 스토리형</h2><p class="ref">참고: 아이파크 디벨롭먼트</p>
+          <p>전면 사진이 한 장씩 덮어 올라오며 이야기를 풀어 갑니다. 고급스럽고 차분한 흐름으로 회사의 무게감을 전합니다.</p>
+          <div class="tags"><span>전면 사진 덮어 올리기</span><span>아코디언 카드</span><span>순서대로 짚는 계통도</span></div>
+          <div class="go">시안 보기<i>→</i></div></div>
+      </a>
+      <a class="card" href="3-hwacheon/index.html">
+        <div class="shot"><img src="thumbs/3.jpg" alt="시안 3 메인 화면" width="960" height="600"><span class="no">03</span></div>
+        <div class="body"><h2>테크 쇼룸형</h2><p class="ref">참고: 화천기계</p>
+          <p>설비가 스크롤에 따라 회전하다가 화면 가득 펼쳐집니다. 장비를 전시장처럼 보여 주는 구성이라 제품 중심 기업에 잘 맞습니다.</p>
+          <div class="tags"><span>프레임 스크롤</span><span>화면 확장 전환</span><span>분야별 제품 칩</span></div>
+          <div class="go">시안 보기<i>→</i></div></div>
+      </a>
+      <a class="card" href="4-keoc/index.html">
+        <div class="shot"><img src="thumbs/4.jpg" alt="시안 4 메인 화면" width="960" height="600"><span class="no">04</span></div>
+        <div class="body"><h2>클린 신뢰형</h2><p class="ref">참고: KEOC</p>
+          <p>흰 바탕과 둥근 카드, 넉넉한 여백으로 읽기 편합니다. 정보가 가장 또렷하게 정리되어 처음 방문한 고객도 쉽게 찾습니다.</p>
+          <div class="tags"><span>밝은 화면</span><span>둥근 카드</span><span>번호 핫스팟 계통도</span></div>
+          <div class="go">시안 보기<i>→</i></div></div>
+      </a>
+      <a class="card" href="5-hylock/index.html">
+        <div class="shot"><img src="thumbs/5.jpg" alt="시안 5 메인 화면" width="960" height="600"><span class="no">05</span></div>
+        <div class="body"><h2>3D 인터랙티브형</h2><p class="ref">참고: 하이록 센서 데모</p>
+          <p>폭발차단밸브가 3D로 분해되고 다시 체결되며 화면을 따라 움직입니다. 기술력을 가장 강하게 보여 주는 안입니다.</p>
+          <div class="tags"><span>3D 제품 분해·조립</span><span>드래그 회전</span><span>상세 3D 보기</span></div>
+          <div class="go">시안 보기<i>→</i></div></div>
+      </a>
+      <a class="card" href="6-awwwards/index.html">
+        <div class="shot"><img src="thumbs/6.jpg" alt="시안 6 메인 화면" width="960" height="600"><span class="no">06</span></div>
+        <div class="body"><h2>글로벌 어워드형</h2><p class="ref">참고: Q Industrial · Awwwards Site of the Day 수상작</p>
+          <p>검정 바탕에 빨강 한 가지 색으로 힘을 준 해외 수상작 스타일입니다. 큰 글자와 과감한 움직임으로 가장 개성이 뚜렷합니다.</p>
+          <div class="tags"><span>대형 타이포</span><span>가로 제품 타임라인</span><span>목록 · 격자 전환</span></div>
+          <div class="go">시안 보기<i>→</i></div></div>
+      </a>
+    </div>
+    <section class="common" aria-label="시안 공통 구성">
+      <div><h3>메인</h3><p>영상 3편 전환, 폭발방지 계통도, 사업 분야 5개, 안전컨설팅, 회사소개, 오시는 길, 견적문의</p></div>
+      <div><h3>제품 목록</h3><p>FIREYE, 폭발예방, 폭발방지, AIR FLOW 분야 탭과 제품군별 카드</p></div>
+      <div><h3>제품 상세</h3><p>제품 소개, 주요 정보 표, 적용 설비, 인증 표시, 상담 안내</p></div>
+      <div><h3>자료 요청</h3><p>회사명과 연락처, 요청 목적을 받아 카탈로그를 보내는 창</p></div>
+    </section>
+  </div>
+</main>
+<footer><div class="wrap">세진에스앤피(주) 홈페이지 리뉴얼 시안 · 제작 탱탱소프트</div></footer>
+</body>
+</html>
